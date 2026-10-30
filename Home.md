@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Docs/SwiftBash.jpg" alt="SwiftBash — a Bash interpreter written in Swift" width="100%">
+  <img src="https://github.com/cocoanetics/SwiftBash/raw/main/Docs/SwiftBash.jpg" alt="SwiftBash — a Bash interpreter written in Swift" width="100%">
 </p>
 
 # SwiftBash
